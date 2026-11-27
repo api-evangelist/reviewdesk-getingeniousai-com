@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ReviewDesk (Ingenious AI) provides automated decision notices and adverse‑outcome letters for small‑businesses, offering a free tier that includes a notice page, letter generator, and review inbox. The platform integrates with Google sign‑in and hosts a portfolio of AI‑focused tools across compliance, audit, and monitoring, all accessible via a unified dashboard.
+ReviewDesk (Ingenious AI) offers a hosted solution for small‑businesses to comply with automated‑decision‑making regulations. It provides a pre‑use notice page, a human‑review inbox for adverse‑outcome letters, and an audit‑trail that timestamps each decision step. Users can generate letters and notices without an account, while paid plans add multi‑jurisdiction support, opt‑out handling, SLA clocks, and export of evidence packs. The platform integrates with Google sign‑in and includes AI‑driven tools for compliance, audit, and monitoring, all accessible through a unified web dashboard.
 
 **Areas:** Company · AI · Compliance · LegalTech · Automation
 
@@ -72,7 +72,7 @@ ReviewDesk (Ingenious AI) provides automated decision notices and adverse‑outc
 
 Everything profiled for ReviewDesk (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reviewdesk-getingeniousai-com/](https://apis.io/providers/reviewdesk-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (33)
+### APIs (35)
 
 - [ReviewDesk (Ingenious AI) Altcha API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-altcha-api/) — The Altcha API from ReviewDesk (Ingenious AI) — 1 operation(s) for altcha.
 - [ReviewDesk (Ingenious AI) App API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-app-api/) — The App API from ReviewDesk (Ingenious AI) — 18 operation(s) for app.
@@ -107,6 +107,8 @@ Everything profiled for ReviewDesk (Ingenious AI) is published on APIs.io rather
 - [ReviewDesk (Ingenious AI) Traces API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-traces-api/) — The Traces API from ReviewDesk (Ingenious AI) — 3 operation(s) for traces.
 - [ReviewDesk (Ingenious AI) Try API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-try-api/) — The Try API from ReviewDesk (Ingenious AI) — 5 operation(s) for try.
 - [ReviewDesk (Ingenious AI) Usage API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-usage-api/) — The Usage API from ReviewDesk (Ingenious AI) — 1 operation(s) for usage.
+- [ReviewDesk (Ingenious AI) Defence Packs API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-defence-packs-api/) — The Defence Packs API from ReviewDesk (Ingenious AI) — 2 operation(s) for defence packs.
+- [ReviewDesk (Ingenious AI) Review Decisions API](https://apis.io/apis/reviewdesk-getingeniousai-com/reviewdesk-getingeniousai-com-review-decisions-api/) — The Review Decisions API from ReviewDesk (Ingenious AI) — 1 operation(s) for review decisions.
 
 ### Published properties
 
@@ -154,16 +156,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 44.5** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 44.5** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 37.9 |
+| Discoverability | 67.9 |
+| Contract quality | 42.3 |
 | Contract governance | 79.1 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 39.8 |
-| Access clarity | 52.1 |
+| Access clarity | 42.1 |
 
 **Agent readiness 35.4** — agent-ready
 
